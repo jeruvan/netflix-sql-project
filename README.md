@@ -1,4 +1,17 @@
-# Netflix Movies and TV Shows Data Analysis using SQL
+# Netflix Content Analysis — SQL
+
+SQL analysis of Netflix's catalogue of movies and TV shows (Kaggle dataset), answering 15 business questions on content mix, ratings, geography and genres.
+
+**Business questions**
+- What is the split of movies vs TV shows, and which ratings dominate each?
+- Which countries produce the most content, and how does India's output trend by year?
+- Which genres are largest, who are the most frequent directors/actors, and how long is the longest movie?
+- How much content lacks a director, and how is content categorised by keywords?
+
+**Skills demonstrated:** SQL aggregation and filtering · `GROUP BY` / ranking · string and date functions · genre and country breakdowns · content categorisation with `CASE`
+
+**Key findings:** see *Findings and Conclusion* at the end — content distribution, common ratings, geographical patterns and keyword categorisation.
+
 ![Netflix Logo](https://github.com/jeruvan/netflix-sql-project/blob/main/Netflix_Logo_RGB.png)
 
 ## Overview
